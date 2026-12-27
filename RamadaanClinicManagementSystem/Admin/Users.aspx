@@ -9,7 +9,7 @@
         .rcms-users-wrap {
             animation: rcmsUsersFade 0.4s cubic-bezier(0.22, 1, 0.36, 1) both;
         }
-
+ 
         @keyframes rcmsUsersFade {
             from { opacity: 0; transform: translateY(10px); }
             to { opacity: 1; transform: translateY(0); }
