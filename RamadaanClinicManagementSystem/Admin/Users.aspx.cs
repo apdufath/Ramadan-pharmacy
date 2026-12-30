@@ -7,7 +7,7 @@ using System.Web.UI.WebControls;
 using RamadaanClinicManagementSystem.Helpers;
 
 namespace RamadaanClinicManagementSystem.Admin
-{
+{ 
     public partial class Users : Page
     {
         protected void Page_Load(object sender, EventArgs e)
