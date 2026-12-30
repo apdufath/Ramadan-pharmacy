@@ -26,7 +26,7 @@ namespace RamadaanClinicManagementSystem.Admin
             ToggleSpecializationField();
         }
 
-        private void ToggleSpecializationField()
+        private void ToggleSpecializationField() 
         {
             bool isDoctor = string.Equals(ddlRole.SelectedValue, AuthHelper.RoleDoctor, StringComparison.OrdinalIgnoreCase);
             pnlSpecialization.Visible = isDoctor;
